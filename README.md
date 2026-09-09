@@ -1,30 +1,38 @@
-# Hi there, I'm Aum Shukla 👋
+<div align="center">
 
-**Information Technology Scholar | AI & Systems Security Enthusiast**
+# `[ SYSTEM INITIALIZED: 0xVECTR71 // AUM SHUKLA ]`
 
-Passionate about low-level system design, machine learning pipelines, and defensive cybersecurity operations. Currently completing a Diploma in Information Technology under MSBTE while actively exploring data mining, Linux internals, and systems engineering.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2800&pause=1000&color=00F0FF&center=true&vCenter=true&width=550&lines=INFORMATION+TECHNOLOGY+SCHOLAR;SYSTEMS+ENGINEERING+%7C+AI+PIPELINES;RAPIDMINER+DATA+MINING+%7C+CYBERSECURITY;MSBTE+IF3K+%7C+87.06%25+FIRST+CLASS+DISTINCTION)](https://git.io/typing-svg)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SECURITY-TRYHACKME-00F0FF?style=for-the-badge&logo=tryhackme&logoColor=black&labelColor=0a0e17" alt="TryHackMe"/>
+  <img src="https://img.shields.io/badge/RUNTIME-LINUX_KERNEL-7000FF?style=for-the-badge&logo=linux&logoColor=white&labelColor=0a0e17" alt="Linux"/>
+  <img src="https://img.shields.io/badge/DATA_CORE-RAPIDMINER-FF0055?style=for-the-badge&logo=databricks&logoColor=white&labelColor=0a0e17" alt="RapidMiner"/>
+  <img src="https://img.shields.io/badge/ACADEMIC-HARVARD_CS50-22c55e?style=for-the-badge&logo=edx&logoColor=white&labelColor=0a0e17" alt="CS50"/>
+</p>
+
+┌──[ NODE TELEMETRY ]────────────────────────────────────────────────────────┐
+│ • OPERATOR      : Aum Shukla                                               │
+│ • LOCATION      : Navi Mumbai, Maharashtra, India                          │
+│ • CORE PATH     : Systems Programming, AI Engineering & Defensive Security │
+│ • ACADEMIC NODE : MSBTE IT Diploma (K-Scheme) | Aggregate: 87.06% (Dist.)  │
+└────────────────────────────────────────────────────────────────────────────┘
+
+
+</div>
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### `// SYSTEM_OVERVIEW.LOG`
 
-- **Languages:** C, C++, Python, SQL, Bash, HTML5, CSS3
-- **Data & AI:** RapidMiner Studio (ETL, Predictive Modeling), Scikit-Learn fundamentals
-- **Systems & Security:** Linux/Unix Administration, Git/GitHub, Network Security, Digital Techniques
-- **Platforms:** TryHackMe, Harvard CS50
+> Information Technology diploma student with a strong technical grounding in systems programming, data structures, and computer architecture. Hands-on experience developing in C, C++, and Python, managing Linux environments, and building predictive machine learning pipelines using **RapidMiner Studio**. Dedicated to advancing practical skills in AI systems, data mining, and defensive cybersecurity operations.
 
 ---
 
-### 📌 Featured Work & Research
+### `// FULL_SPECTRUM_TECH_STACK`
 
-- 📊 **[RapidMiner ML Workflows](#):** Predictive data models and automated data preparation pipelines (classification, clustering, ROC analysis).
-- ✍️ **[Weaponized AI: The New Frontier of Hacking](#):** Published paper analyzing automated offensive attack surfaces, algorithmic defense evasion, and layered defensive architectures.
-- 🛡️ **[Cybersecurity Labs & Bash Automation](#):** Practice labs, penetration testing notes, and custom Bash administrative automation scripts.
-- 💻 **[CS50 Implementations](#):** Problem set implementations covering fundamental data structures, memory management, and algorithms in C and Python.
-
----
-
-### 📬 Connect With Me
-
-- **LinkedIn:** [linkedin.com/in/aum-shukla](https://www.linkedin.com/in/aum-shukla)
-- **Email:** [aumshukla71@gmail.com](mailto:aumshukla71@gmail.com)
+```ascii
+[SYSTEMS & RUNTIMES]   C  ───  C++  ───  PYTHON  ───  BASH  ───  LINUX OS
+[DATA & INTELLIGENCE]  RAPIDMINER  ───  SQL  ───  ETL PIPELINES  ───  DATA NORMALIZATION
+[HARDWARE & NETWORK]   MICROPROCESSORS  ───  DIGITAL LOGIC  ───  NETWORK PROTOCOLS
+[PLATFORMS & VCS]      GIT / GITHUB  ───  TRYHACKME  ───  HARVARD CS50
