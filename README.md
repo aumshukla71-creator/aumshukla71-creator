@@ -15,7 +15,7 @@
 │ • OPERATOR      : Aum Shukla                                               │
 │ • LOCATION      : Navi Mumbai, Maharashtra, India                          │
 │ • CORE PATH     : Systems Programming, AI Engineering & Defensive Security │
-│ • ACADEMIC NODE : MSBTE IT Diploma (K-Scheme) | Aggregate: 87.06% (Dist.)  │
+│ • ACADEMIC NODE : MSBTE IT Diploma (K-Scheme) | Aggregate: 87.06% (Dist.)  │  Data Sprint 2026 Winner.  | 
 └────────────────────────────────────────────────────────────────────────────┘
 
 
