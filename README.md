@@ -2,7 +2,7 @@
 
 # `[ SYSTEM INITIALIZED: C1pher9x // AUM SHUKLA ]`
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2800&pause=1000&color=00F0FF&center=true&vCenter=true&width=550&lines=INFORMATION+TECHNOLOGY+SCHOLAR;SYSTEMS+ENGINEERING+%7C+AI+PIPELINES;RAPIDMINER+DATA+MINING+%7C+CYBERSECURITY;MSBTE+IF3K+%7C+87.06%25+FIRST+CLASS+DISTINCTION)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2800&pause=1000&color=00F0FF&center=true&vCenter=true&width=550&lines=INFORMATION+TECHNOLOGY+SCHOLAR;SYSTEMS+ENGINEERING+%7C+AI+PIPELINES;RAPIDMINER+DATA+MINING+%7C+CYBERSECURITY;MSBTE+IF2K+%7C+87.06%25+FIRST+CLASS+DISTINCTION)](https://git.io/typing-svg)
 
 <p align="center">
   <img src="https://img.shields.io/badge/SECURITY-TRYHACKME-00F0FF?style=for-the-badge&logo=tryhackme&logoColor=black&labelColor=0a0e17" alt="TryHackMe"/>
