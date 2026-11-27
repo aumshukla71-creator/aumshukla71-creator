@@ -11,12 +11,16 @@
   <img src="https://img.shields.io/badge/ACADEMIC-HARVARD_CS50-22c55e?style=for-the-badge&logo=edx&logoColor=white&labelColor=0a0e17" alt="CS50"/>
 </p>
 
-┌──[ NODE TELEMETRY ]────────────────────────────────────────────────────────┐
-│ • OPERATOR      : Aum Shukla                                               │
-│ • LOCATION      : Navi Mumbai, Maharashtra, India                          │
-│ • CORE PATH     : Systems Programming, AI Engineering & Defensive Security │
-│ • ACADEMIC NODE : MSBTE IT Diploma (K-Scheme) | Aggregate: 87.06% (Dist.)  │  Data Sprint 2026 Winner.  | 
-└────────────────────────────────────────────────────────────────────────────┘
+```text
+┌─[ NODE TELEMETRY ]───────────────────────────────────────────────────────┐
+│ • OPERATOR      : Aum Shukla                                             │
+│ • LOCATION      : Navi Mumbai, Maharashtra, India                        │
+│ • CORE PATH     : Systems Programming, AI Engineering & Defensive Sec.   │
+│ • ACADEMIC NODE : MSBTE IT Diploma (K-Scheme) | Aggregate: 87.06% (Dist.)│
+│ • RECOGNITION   : Data Sprint 2026 Winner                                │
+└──────────────────────────────────────────────────────────────────────────┘
+```
+```
 
 
 </div>
